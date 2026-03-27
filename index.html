@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Database</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1><i class="fas fa-film"></i> Movie Database</h1>
+      <nav>
+        <ul>
+          <li><a href="#" id="home-link" class="active">Home</a></li>
+          <li><a href="#" id="favorites-link">Favorites</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" id="movie-name" placeholder="Search for a movie...">
+        <button id="search-button">Search</button>
+      </div>
+      <div class="theme-toggle">
+        <input type="checkbox" id="dark-mode-toggle">
+        <label for="dark-mode-toggle">
+          <i class="fas fa-sun"></i>
+          <i class="fas fa-moon"></i>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Home View -->
+      <section id="home-view">
+        <div class="hero">
+          <h2>Welcome to Movie Database</h2>
+          <p>View movie information, rate films, and save your favorites.</p>
+        </div>
+
+        <div class="featured-movie">
+          <h3>Featured Movie</h3>
+          <div class="movie-card" id="featured-movie-card">
+            <!-- Movie details will be inserted here by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Movie Details View -->
+      <section id="movie-details-view" class="hidden">
+        <button class="back-button" id="back-button"><i class="fas fa-arrow-left"></i> Back</button>
+        
+        <div class="movie-details-container">
+          <div class="movie-poster">
+            <!-- Poster will be inserted here by JavaScript -->
+          </div>
+          
+          <div class="movie-info">
+            <!-- Movie information will be inserted here by JavaScript -->
+          </div>
+        </div>
+        
+        <div class="movie-extra">
+          <div class="rating-comparison">
+            <h3>Rating Comparison</h3>
+            <div class="ratings-chart">
+              <!-- Ratings chart will be inserted here by JavaScript -->
+            </div>
+          </div>
+          
+          <div class="user-rating">
+            <h3>Rate This Movie</h3>
+            <div class="rating-input">
+              <div class="stars">
+                <i class="far fa-star" data-value="1"></i>
+                <i class="far fa-star" data-value="2"></i>
+                <i class="far fa-star" data-value="3"></i>
+                <i class="far fa-star" data-value="4"></i>
+                <i class="far fa-star" data-value="5"></i>
+              </div>
+              <p class="rating-text">Click to rate</p>
+              <textarea id="review-text" placeholder="Write your review (optional)"></textarea>
+              <button id="save-rating">Save Rating</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Favorites View -->
+      <section id="favorites-view" class="hidden">
+        <h2>My Favorites</h2>
+        <div class="favorites-container">
+          <!-- Favorites will be inserted here by JavaScript -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Movie Database. All rights reserved.</p>
+      <p>Developed by: Amarnath B Madki</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
